@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "vite",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-"deploy": "gh-pages -d dist"
+  "dev": "vite",
+  "build": "vite build",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d dist"
+}
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
